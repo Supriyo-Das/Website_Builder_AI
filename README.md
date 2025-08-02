@@ -59,7 +59,7 @@ It's designed for developers, designers, and entrepreneurs who want to quickly p
 1. **Fork the repo**
 2. **Clone your fork**
    ```bash
-   git clone 
+   git clone https://github.com/Supriyo-Das/Website_Builder_AI
    ```
 3. **Create a branch**
    ```bash
